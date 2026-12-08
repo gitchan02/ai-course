@@ -6,7 +6,7 @@
 
 | 생긴 문제 | 해결 |
 |---|---|
-| | |
+| Cline(gemma4)이 `lib/main.dart`를 고치다가 40번째 줄에 `StreamSubscription<BatteryState>? _subscriptio`를 반복해서 적고, 그 아래 `initState` 시작 부분을 덮어썼다. `flutter analyze`에서 error 30개가 나왔다 | Cline에 새 작업으로 깨진 줄과 고칠 내용(`_subscription` 필드 선언, `initState`에서 `super.initState()` 호출 뒤 `_initBattery()` 실행)을 정확히 적어 보냈다. 고친 뒤 `flutter analyze` error 0개, `flutter test` 통과를 확인했다 |
 
 ## 2단계. 잔량 기록과 남은 시간 계산
 
