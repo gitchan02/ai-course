@@ -4,6 +4,7 @@ import 'package:battery_plus/battery_plus.dart';
 import 'package:flutter/material.dart';
 
 import 'battery_calc.dart';
+import 'battery_service.dart';
 
 void main() {
   runApp(const MyApp());
@@ -94,6 +95,7 @@ class _MyHomePageState extends State<MyHomePage> {
         _records.add(BatteryRecord(DateTime.now(), level));
       }
     });
+    await startBatteryService();
   }
 
   String _getBatteryStateString(BatteryState? state) {
